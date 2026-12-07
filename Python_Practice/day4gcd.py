@@ -14,3 +14,17 @@ def divisors(num):
             divs.append(i)
     return divs
 print(divisors(10))
+
+#palindrome porgram 
+def is_palindrome_loop(text):
+    cleaned = str(text).lower().replace(" ", "")
+    left = 0
+    right = len(cleaned) - 1
+    while left < right:
+        if cleaned[left] != cleaned[right]:
+            return False
+        left += 1
+        right -= 1
+    return True
+print(is_palindrome_loop("level"))   # True
+print(is_palindrome_loop("python")) 
