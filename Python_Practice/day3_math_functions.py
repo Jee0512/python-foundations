@@ -1,5 +1,5 @@
 
-# reverse the number 
+# reverse the number program
 def reverse_num(num):
     reverse=0
     while num>0:
