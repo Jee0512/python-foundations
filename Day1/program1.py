@@ -6,7 +6,6 @@ result = get_last_digit(num)
 print(result)
 
 #count digit in the number
-
 def count_digit(num):
     count=0
     while num>0:
