@@ -1,4 +1,5 @@
 # find the last digit 
+
 def get_last_digit(value):
   return value % 10
 num = int(input("enter the number : "))
